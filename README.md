@@ -1,2 +1,2 @@
-# go-os
-this os is still in beta expect bugs
+#login stuff
+Username: userPassword: 1234Root Password: 1234 Built by: Theo
